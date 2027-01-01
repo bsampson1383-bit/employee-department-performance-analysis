@@ -43,4 +43,9 @@ The goal is to explore employee and department data and answer business question
 - PARTITION BY
 
 ## Project Conclusion
-This analysis demonstrates how SQL can be used to answer business questions about employee data, department workload, salaries, project assignments, and attendance.
+## Key Findings
+- The IT department recorded the highest project workload at 75 hours.
+- Michael recorded the highest total project hours at 75 hours across two projects.
+- IT had the highest average department salary at $80,000.
+- 60% of attendance records were Present, 20% Absent, and 20% Late.
+- Alicia had no projects assigned during the analysis period.
